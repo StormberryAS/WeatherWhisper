@@ -35,6 +35,7 @@ theme: null
 exclude:
   - DISCLAIMER.md
   - LICENSE
+  - NOTICE
   - README.md
   - bump_assets.py
   - tools/
